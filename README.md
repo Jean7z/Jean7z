@@ -1,34 +1,21 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Bóveda monumental y esfera celeste" width="100%">
+  <img src="assets/banner.png" alt="Observatorio monumental y esfera celeste grabados en índigo y plata" width="100%">
 </p>
 
-<p align="center">
-  <img src="assets/divider.png" alt="" width="70%">
-</p>
+<p align="center"><em>Ingeniería inversa · sistemas Android · desarrollo nativo</em></p>
 
-<p align="center">
-  <em>Ingeniería inversa, sistemas nativos y arquitecturas de bajo nivel.</em>
-</p>
+## Proyectos públicos
 
-## I · Opera
+**[temporary-root-samsung-5.4-research](https://github.com/Jean7z/temporary-root-samsung-5.4-research)**
 
-- [**temporary-root-samsung-5.4-research**](https://github.com/Jean7z/temporary-root-samsung-5.4-research) — Cartografía verificada de root temporal en Samsung Galaxy S21 Ultra, kernel `5.4.274-qgki`.
-- [**gta-sa-clothes-selector**](https://github.com/Jean7z/gta-sa-clothes-selector) — Selector de vestuario in-game para GTA: San Andreas 2.10 Android (AML), C++.
+Investigación reproducible sobre root temporal en Samsung Galaxy S21 Ultra y kernel `5.4.274-qgki`.
 
-El resto del archivo permanece privado.
+**[gta-sa-clothes-selector](https://github.com/Jean7z/gta-sa-clothes-selector)**
 
-<p align="center">
-  <img src="assets/divider.png" alt="" width="70%">
-</p>
+Selector de vestuario nativo para GTA: San Andreas 2.10 en Android Mod Loader.
 
-## II · Studia
+## Áreas de trabajo
 
-Kernel y seguridad en Android (`SM-G998U` / `qgki`) · análisis binario y ports nativos · C/C++, Kotlin, Java · modding sobre Android Mod Loader.
+Kernel y seguridad en Android · análisis binario · C/C++, Kotlin y Java · desarrollo nativo y modding.
 
-<p align="center">
-  <img src="assets/divider.png" alt="" width="70%">
-</p>
-
-<p align="center">
-  <sub>Grabados de referencia: Andreas Cellarius, <em>Harmonia Macrocosmica</em> (1660) · Giovanni Battista Piranesi, <em>Carceri d'Invenzione</em> (1750). Dominio público, reinterpretados en índigo y plata.</sub>
-</p>
+<sub>Dirección visual inspirada en la cartografía celeste de [Andreas Cellarius, <em>Harmonia Macrocosmica</em> (1660)](https://commons.wikimedia.org/wiki/File:PLANISPH%C3%86RIVM_COPERNICANVM_(CBL_Rare_Books_AI788,_plate_22).jpg) y la arquitectura visionaria de [Giovanni Battista Piranesi, <em>Carceri d'Invenzione</em> (1750)](https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Piranesi_-_Le_Carceri_d%27Invenzione_-_First_Edition_-_1750_-_14_-_The_Gothic_Arch.jpg). Obras de dominio público; tratamiento visual reinterpretado.</sub>
