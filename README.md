@@ -1,21 +1,23 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Observatorio monumental y esfera celeste grabados en índigo y plata" width="100%">
+  <img src="assets/banner.jpg" alt="Arco monumental de Piranesi, tratado en índigo, plata y marfil" width="100%">
 </p>
 
-<p align="center"><em>Ingeniería inversa · sistemas Android · desarrollo nativo</em></p>
+<p align="center"><em>Seguridad Android · kernel · análisis nativo</em></p>
 
-## Proyectos públicos
+## Proyectos
 
-**[temporary-root-samsung-5.4-research](https://github.com/Jean7z/temporary-root-samsung-5.4-research)**
+**[Root temporal en Galaxy S21 Ultra](https://github.com/Jean7z/temporary-root-samsung-5.4-research)**
 
-Investigación reproducible sobre root temporal en Samsung Galaxy S21 Ultra y kernel `5.4.274-qgki`.
+Mapa de investigación verificada sobre Samsung Galaxy S21 Ultra (`SM-G998U`), kernel `5.4.274-qgki`.
 
-**[gta-sa-clothes-selector](https://github.com/Jean7z/gta-sa-clothes-selector)**
+**[Selector de vestuario para GTA: San Andreas Android](https://github.com/Jean7z/gta-sa-clothes-selector)**
 
-Selector de vestuario nativo para GTA: San Andreas 2.10 en Android Mod Loader.
+Launcher nativo C++/AML para el selector de vestuario, sin CLEO ni loader adicional.
 
 ## Áreas de trabajo
 
-Kernel y seguridad en Android · análisis binario · C/C++, Kotlin y Java · desarrollo nativo y modding.
+- **Seguridad y kernel:** Android/QGKI, investigación técnica y análisis de binarios.
+- **Desarrollo nativo:** C/C++, Kotlin y Java.
+- **Modding:** Android Mod Loader y herramientas dentro del juego.
 
-<sub>Dirección visual inspirada en la cartografía celeste de [Andreas Cellarius, <em>Harmonia Macrocosmica</em> (1660)](https://commons.wikimedia.org/wiki/File:PLANISPH%C3%86RIVM_COPERNICANVM_(CBL_Rare_Books_AI788,_plate_22).jpg) y la arquitectura visionaria de [Giovanni Battista Piranesi, <em>Carceri d'Invenzione</em> (1750)](https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Piranesi_-_Le_Carceri_d%27Invenzione_-_First_Edition_-_1750_-_14_-_The_Gothic_Arch.jpg). Obras de dominio público; tratamiento visual reinterpretado.</sub>
+<sub>Dirección visual: cartografía celeste de [Andreas Cellarius, <em>Harmonia Macrocosmica</em> (1660)](https://commons.wikimedia.org/wiki/File:PLANISPH%C3%86RIVM_COPERNICANVM_(CBL_Rare_Books_AI788,_plate_22).jpg) y arquitectura visionaria de [Giovanni Battista Piranesi, <em>Carceri d'Invenzione</em>, “The Grand Piazza” (1750)](https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Piranesi_-_Le_Carceri_d%27Invenzione_-_First_Edition_-_1750_-_04_-_The_Grand_Piazza.jpg). Referencias históricas de dominio público.</sub>
